@@ -9,6 +9,7 @@ import feign.gson.GsonDecoder;
 import org.apache.commons.lang3.builder.ReflectionToStringBuilder;
 import org.apache.commons.lang3.builder.ToStringStyle;
 
+@lombok.Data
 public interface NationalizeClient {
 
     @RequestLine("GET /?name={name}")
